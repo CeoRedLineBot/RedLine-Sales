@@ -40,9 +40,9 @@ RedLine Sales فروشگاه تلگرامی مستقلی برای **RedLinePanel
   set -e
   sales_tmp="$(mktemp -d)"
   cd "$sales_tmp"
-  curl -fL --retry 2 +    https://github.com/CeoRedLine/RedLineSales/archive/refs/heads/main.tar.gz +    -o RedLineSales.tar.gz
-  tar -xzf RedLineSales.tar.gz
-  cd RedLineSales-main
+  curl -fL --retry 2 "https://github.com/CeoRedLineBot/RedLine-Sales/archive/refs/heads/main.tar.gz" -o RedLine-Sales.tar.gz
+  tar -xzf RedLine-Sales.tar.gz
+  cd RedLine-Sales-main
   sudo bash upgrade.sh
 )
 ```
