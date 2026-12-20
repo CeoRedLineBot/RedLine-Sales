@@ -3,7 +3,9 @@ set -euo pipefail
 umask 077
 [[ $EUID -eq 0 ]] || { echo 'Run as root.'; exit 1; }
 HERE=$(cd -- "$(dirname -- "$0")" && pwd)
-if [[ ! -f /opt/redline-sales/app.py ]]; then
+# A failed first install may leave app.py behind before the service is installed.
+if [[ ! -f /opt/redline-sales/app.py ]] ||
+   [[ ! -f /etc/systemd/system/redline-sales.service && ! -x /usr/local/bin/redline-sales ]]; then
   exec bash "$HERE/install.sh"
 fi
 backup=$(mktemp -d /root/redline-sales-upgrade-XXXXXXXX)
