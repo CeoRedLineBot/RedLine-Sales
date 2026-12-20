@@ -1,0 +1,16 @@
+RedLineSales v0.2.4 verification
+
+PASS - 183 test cases in the desktop suite with temporary SQLite databases, simulated
+Telegram and RedLinePanel, and local HTTP/TLS. PASS - 25 targeted tests after the
+final empty-support-field check.
+
+Cases include an empty first-run catalogue, owner-created draft and published
+products, stale category buttons, category eligibility for publishing, native
+Telegram admin navigation, explicit Telegram keyboard compatibility fallback,
+trial quotas and resets, deferred trial and wallet delivery, duplicate prevention,
+pending card receipts, and optional customer support.
+
+PASS - Python compilation and installer files checked for LF and executable
+archive mode. The local Windows sandbox could not launch Git Bash, so a Bash
+runtime syntax check and a real Linux systemd install were not performed here.
+Production Telegram, TLS and RedLinePanel credentials were not used.
